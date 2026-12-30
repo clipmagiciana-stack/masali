@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 54" fill="none" stroke="#edc77a" stroke-width="2" stroke-linejoin="round">
+<path d="M40 47Q20 29 40 5Q60 29 40 47Z"/><path id="petal" d="M40 47C21 46 13 33 13 13C20 15 25 18 30 24M40 47Q17 53 3 29L16 30M40 47Q28 29 40 16M40 47Q25 41 22 25Q29 29 31 34"/><use href="#petal" transform="translate(80 0) scale(-1 1)"/><path fill="#edc77a" stroke="none" d="M40 26Q33 33 40 43Q47 33 40 26M26 5l1 4 4 1-4 1-1 4-1-4-4-1 4-1zm28 0 1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/></svg>
